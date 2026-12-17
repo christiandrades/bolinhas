@@ -6,10 +6,10 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Bolhinhas">
+<meta name="apple-mobile-web-app-title" content="Bolinhas">
 <meta name="theme-color" content="#000000">
 <meta name="format-detection" content="telephone=no">
-<title>Bolhinhas</title>
+<title>Bolinhas</title>
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="icon" type="image/png" href="icon.png">
 <style>
@@ -56,14 +56,14 @@ canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:
 <div id="gate" hidden><p>Só para adultos: toque 1, 2 e 3 em ordem</p><b data-n="1">1</b><b data-n="2">2</b><b data-n="3">3</b></div>
 <div id="menu" hidden>
  <div class="in">
-  <header><h1>Bolhinhas <span>·</span> adultos</h1><button class="go" id="back">Voltar ao jogo</button></header>
+  <header><h1>Bolinhas <span>·</span> adultos</h1><button class="go" id="back">Voltar ao jogo</button></header>
   <h2>Fase</h2><div class="grid" id="phases"></div>
   <h2>Dificuldade</h2><div class="seg" id="levels"></div>
   <h2>Som</h2><div class="seg" id="snd"></div>
   <p class="stat">Acertos desde que abriu o jogo: <b id="hits">0</b></p>
   <details><summary>Travar o iPhone com Acesso Guiado</summary><ol>
    <li>Ajustes, Acessibilidade, Acesso Guiado: ligue e defina um código.</li>
-   <li>Abra o Bolhinhas e clique 3 vezes no botão lateral. Toque em Iniciar.</li>
+   <li>Abra o Bolinhas e clique 3 vezes no botão lateral. Toque em Iniciar.</li>
    <li>Para sair: clique 3 vezes no botão lateral, digite o código e toque em Encerrar.</li>
   </ol></details>
   <details><summary>Como abrir este menu</summary><ol>
@@ -87,7 +87,7 @@ const PHASES=[
  {id:'match',nome:'Mesma cor',d:'Estourar só as bolas da cor da moldura. As outras só balançam.',c:'#bf5af2'},
  {id:'paint',nome:'Pintar com luz',d:'O dedo deixa um rastro colorido. Bom para os bem pequenos.',c:'#ff9f0a'}];
 const LEVELS=['Fácil','Médio','Desafio'];
-const KEY='bolhinhas.v1',Z=72,HOLD=3000;
+const KEY='bolinhas.v1',Z=72,HOLD=3000;
 const S={phase:'pop',level:1,sound:true};
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
 function fix(){if(!PHASES.some(p=>p.id===S.phase))S.phase='pop';S.level=Math.min(3,Math.max(1,S.level|0||1));S.sound=S.sound!==false}
