@@ -20,8 +20,14 @@ Cada fase tem três níveis: Fácil, Médio e Desafio.
 
 Abra o link no Safari, toque em Compartilhar e depois em Adicionar à Tela de Início.
 
+## Instalar no Android
+
+Baixe o `Bolinhas.apk` na página de [Releases](https://github.com/christiandrades/bolinhas/releases) e abra o arquivo no celular. O Android pede para permitir a instalação de apps daquela origem (Arquivos, Chrome ou WhatsApp): permita e toque em Instalar. Se o Play Protect avisar que não conhece o app, toque em Mais detalhes e em Instalar mesmo assim.
+
+O app funciona sem internet, não pede nenhuma permissão e abre em tela cheia. Para gerar o APK a partir do código, veja [android/README.md](android/README.md).
+
 ## Menu dos adultos
 
 Segure o canto superior esquerdo por 3 segundos com um dedo só e toque 1, 2 e 3 em ordem.
 
-Para impedir que a criança saia do jogo, use o Acesso Guiado do iOS (Ajustes > Acessibilidade > Acesso Guiado).
+Para impedir que a criança saia do jogo, use o Acesso Guiado do iOS (Ajustes > Acessibilidade > Acesso Guiado) ou o Fixar app do Android (Configurações > Segurança > Fixar app, com PIN).
